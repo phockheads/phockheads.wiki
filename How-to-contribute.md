@@ -6,5 +6,5 @@ There are no strict rules but the project has organically evolved to follow most
 * Grail card should have enhanced asset information on xchain.io ([example](https://xchain.io/asset/phocks))
 * Sub-asset image size should be **184px x 184px**
 * Grail card can be any size but keep it square
-* Sub-assets should be distributed to grail card hodlers (via dividends or mpma send)
-* Submissions are made via a pull request (preferred) or via a submission form on the website (may take long time to approve)
+* Sub-assets should be distributed to grail card hodlers (via dividends or mpma send) but ultimately it's up to artists
+* Submissions are made via a [pull request](../../blob/main/docs/CONTRIBUTING.md) (preferred) or via a submission form on the website (may take long time to approve)
